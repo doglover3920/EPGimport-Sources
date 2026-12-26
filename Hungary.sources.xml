@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sources>
+<sourcecat sourcecatname="Konyakmeggy XMLTV">
+<source type="gen_xmltv" nocheck="1" channels="http://konyakmeggy.nhely.hu/epg/konyakmeggy.channels.xml">
+<description>Konyakmeggy (xz)</description>
+<url>http://konyakmeggy.nhely.hu/epg/konyakmeggy.xml.xz</url>
+</source>
+</sourcecat>
+</sources>

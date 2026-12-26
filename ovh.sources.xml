@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sources>
+    <sourcecat sourcecatname="OVH">
+        <source type="gen_xmltv" nocheck="1" channels="ovh.channels.xml">
+            <description>Od OVH (standard)</description>
+            <url>https://epg.ovh/pl.gz</url>
+        </source>
+    </sourcecat>
+</sources>
